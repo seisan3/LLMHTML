@@ -206,43 +206,43 @@
     "raw_run": "データ/raw/SPYブレッド/2026-09-14/141818_465864Z"
   },
   "instruments": {
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "instruments": [
       {
         "symbol": "AMEX:SPY",
         "name": "SPY｜時価総額加重",
-        "return_5d_pct": 6.249546976703724,
-        "return_20d_pct": -3.0169904197321795,
-        "rv20_pct": 32.07313191591487,
+        "return_5d_pct": 2.793622527059747,
+        "return_20d_pct": -2.0534234771657722,
+        "rv20_pct": 32.202839902350746,
         "worst_gap20_pct": -2.167561701772436,
-        "avg_dollar_volume20_musd": 46932.1762878235
+        "avg_dollar_volume20_musd": 46612.3004258515
       },
       {
         "symbol": "NASDAQ:QQQ",
         "name": "QQQ｜Nasdaq 100",
-        "return_5d_pct": 8.168296491083883,
-        "return_20d_pct": -4.68363046532173,
-        "rv20_pct": 48.018629344753435,
+        "return_5d_pct": 4.413101394765695,
+        "return_20d_pct": -2.77550782162036,
+        "rv20_pct": 48.29461283756772,
         "worst_gap20_pct": -3.2910202162670377,
-        "avg_dollar_volume20_musd": 40485.1772217175
+        "avg_dollar_volume20_musd": 40265.5970566895
       },
       {
         "symbol": "AMEX:RSP",
         "name": "RSP｜均等加重",
-        "return_5d_pct": 4.946008484381026,
-        "return_20d_pct": -0.279419174568285,
-        "rv20_pct": 22.66736781838872,
+        "return_5d_pct": 2.6453542718265055,
+        "return_20d_pct": 0.1641886344978527,
+        "rv20_pct": 22.579958529411375,
         "worst_gap20_pct": -1.0048607216302186,
-        "avg_dollar_volume20_musd": 2613.036914108
+        "avg_dollar_volume20_musd": 2500.7691233719997
       },
       {
         "symbol": "AMEX:IWM",
         "name": "IWM｜小型株",
-        "return_5d_pct": 6.6209422859592415,
-        "return_20d_pct": -2.0513371281280057,
-        "rv20_pct": 31.331950185982784,
+        "return_5d_pct": 3.6797184996631094,
+        "return_20d_pct": -1.0078987812287776,
+        "rv20_pct": 31.515406130586292,
         "worst_gap20_pct": -1.4636520176686263,
-        "avg_dollar_volume20_musd": 7602.201702004
+        "avg_dollar_volume20_musd": 7562.589577334
       }
     ],
     "source": "データ/csv/TradingView_市場監視.csv"

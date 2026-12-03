@@ -26,11 +26,11 @@ function dualRatioLine(id,ratio,right,range){
  const decimals=(lo,hi)=>{const step=(hi-lo)/4;return step<.01?3:step<1?2:step<10?1:0};
  for(let i=0;i<5;i++){
   const y=T+ph*(1-i/4),lv=llo+(lhi-llo)*i/4,rv=rlo+(rhi-rlo)*i/4;
-  svg.append(E('line',{x1:L,x2:w-R,y1:y,y2:y,class:'grid'}),E('text',{x:L-7,y:y+4,'text-anchor':'end',class:'axis'},f(lv,decimals(llo,lhi))),E('text',{x:w-R+7,y:y+4,'text-anchor':'start',class:'axis',fill:C[1]},f(rv,decimals(rlo,rhi))));
+  svg.append(E('line',{x1:L,x2:w-R,y1:y,y2:y,class:'grid'}),E('text',{x:L-7,y:y+4,'text-anchor':'end',class:'axis',style:'fill:'+C[1]},f(lv,decimals(llo,lhi))),E('text',{x:w-R+7,y:y+4,'text-anchor':'start',class:'axis',style:'fill:'+C[0]},f(rv,decimals(rlo,rhi))));
  }
  for(let i=0;i<3;i++){const d=new Date(t0+(t1-t0)*i/2),x=L+pw*i/2;svg.append(E('text',{x,y:H-6,'text-anchor':i?'middle':'start',class:'axis'},range==='5y'?`${d.getUTCFullYear()}/${d.getUTCMonth()+1}`:`${d.getUTCMonth()+1}/${d.getUTCDate()}`))}
- [[left,llo,lhi,C[0],''],[rightValues,rlo,rhi,C[1],D[1]]].forEach(([rows,lo,hi,color,dash])=>{const d=rows.map(([date,value],i)=>(i?'L':'M')+X(date).toFixed(2)+','+Y(value,lo,hi).toFixed(2)).join('');svg.append(E('path',{d,class:'chart-line',stroke:color,'stroke-dasharray':dash}))});
- legend(b,[name+'（左軸）','SPY（右軸）']);
+ [[rightValues,rlo,rhi,C[0],''],[left,llo,lhi,C[1],D[1]]].forEach(([rows,lo,hi,color,dash])=>{const d=rows.map(([date,value],i)=>(i?'L':'M')+X(date).toFixed(2)+','+Y(value,lo,hi).toFixed(2)).join('');svg.append(E('path',{d,class:'chart-line',stroke:color,'stroke-dasharray':dash}))});
+ legend(b,['SPY（右軸）',name+'（左軸）']);
  const read=document.createElement('div'),tip=document.createElement('div'),days=left.map(x=>x[0]),leftMap=new Map(left),rightMap=new Map(rightValues);
  read.className='chart-readout';tip.className='tip';read.textContent='図に触れると同日の比率とSPY終値を表示';b.append(read,tip);
  let selected=days.length-1;
