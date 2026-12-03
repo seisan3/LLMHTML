@@ -2,6 +2,626 @@
   "schema_version": 1,
   "current": {
     "definition": "calendar-month-on-or-before-price-ratio-v1",
+    "asof": "2026-12-03",
+    "rows": [
+      {
+        "asset": "SPY",
+        "label": "SPY",
+        "file": "Yahoo_米国ETF株価.csv",
+        "symbol": "SPY",
+        "field": "AdjClose",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "754.3499755859375",
+            "end_value": "739.1799926757812",
+            "return_value": -0.020110006497147552,
+            "sign": -1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "771.2548217773438",
+            "end_value": "739.1799926757812",
+            "return_value": -0.041587849042741404,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "676.5905151367188",
+            "end_value": "739.1799926757812",
+            "return_value": 0.09250717552021097,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "QQQ",
+        "label": "QQQ",
+        "file": "Yahoo_米国ETF株価.csv",
+        "symbol": "QQQ",
+        "field": "AdjClose",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "685.280029296875",
+            "end_value": "672.1599731445312",
+            "return_value": -0.019145539912793764,
+            "sign": -1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "716.9229125976562",
+            "end_value": "672.1599731445312",
+            "return_value": -0.062437590801685504,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "620.6040649414062",
+            "end_value": "672.1599731445312",
+            "return_value": 0.08307375203543439,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "SOX",
+        "label": "SOX",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "NASDAQ:SOX",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "10600.3962",
+            "end_value": "10002.2938",
+            "return_value": -0.05642264578752255,
+            "sign": -1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "11352.1287",
+            "end_value": "10002.2938",
+            "return_value": -0.11890588414488289,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "7280.511",
+            "end_value": "10002.2938",
+            "return_value": 0.37384502269140174,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "XLB",
+        "label": "XLB 素材",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "AMEX:XLB",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "52.59",
+            "end_value": "52.2",
+            "return_value": -0.007415858528237307,
+            "sign": -1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "52.62",
+            "end_value": "52.2",
+            "return_value": -0.00798175598631699,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "44.495",
+            "end_value": "52.2",
+            "return_value": 0.17316552421620407,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "XLC",
+        "label": "XLC 通信",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "AMEX:XLC",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "101.44",
+            "end_value": "108.63",
+            "return_value": 0.07087933753943218,
+            "sign": 1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "113.38",
+            "end_value": "108.63",
+            "return_value": -0.04189451402363733,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "115.13",
+            "end_value": "108.63",
+            "return_value": -0.05645791713714931,
+            "sign": -1
+          }
+        ]
+      },
+      {
+        "asset": "XLE",
+        "label": "XLE エネルギー",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "AMEX:XLE",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "66.68",
+            "end_value": "62.83",
+            "return_value": -0.05773845230953809,
+            "sign": -1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "64.62",
+            "end_value": "62.83",
+            "return_value": -0.02770040235221294,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "45.915",
+            "end_value": "62.83",
+            "return_value": 0.36839812697375585,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "XLF",
+        "label": "XLF 金融",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "AMEX:XLF",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "57.19",
+            "end_value": "56.6",
+            "return_value": -0.010316488896660255,
+            "sign": -1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "58.56",
+            "end_value": "56.6",
+            "return_value": -0.03346994535519126,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "53.55",
+            "end_value": "56.6",
+            "return_value": 0.05695611577964519,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "XLI",
+        "label": "XLI 資本財",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "AMEX:XLI",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "171.32",
+            "end_value": "172.3",
+            "return_value": 0.005720289516693906,
+            "sign": 1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "174.56",
+            "end_value": "172.3",
+            "return_value": -0.012946837763519707,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "154.21",
+            "end_value": "172.3",
+            "return_value": 0.1173075676026198,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "XLK",
+        "label": "XLK 情報技術",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "AMEX:XLK",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "176.51",
+            "end_value": "167.09",
+            "return_value": -0.053368081128547955,
+            "sign": -1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "185.97",
+            "end_value": "167.09",
+            "return_value": -0.10152175082002474,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "144.995",
+            "end_value": "167.09",
+            "return_value": 0.15238456498499947,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "XLP",
+        "label": "XLP 生活必需品",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "AMEX:XLP",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "88.95",
+            "end_value": "91.7",
+            "return_value": 0.030916245081506463,
+            "sign": 1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "85.26",
+            "end_value": "91.7",
+            "return_value": 0.0755336617405583,
+            "sign": 1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "78.83",
+            "end_value": "91.7",
+            "return_value": 0.1632627172396296,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "XLRE",
+        "label": "XLRE 不動産",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "AMEX:XLRE",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "43.67",
+            "end_value": "43.89",
+            "return_value": 0.005037783375314861,
+            "sign": 1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "44.25",
+            "end_value": "43.89",
+            "return_value": -0.008135593220338983,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "41.07",
+            "end_value": "43.89",
+            "return_value": 0.06866325785244703,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "XLU",
+        "label": "XLU 公益",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "AMEX:XLU",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "43.42",
+            "end_value": "44.65",
+            "return_value": 0.028327959465684015,
+            "sign": 1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "43.03",
+            "end_value": "44.65",
+            "return_value": 0.03764815245177783,
+            "sign": 1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "43.8",
+            "end_value": "44.65",
+            "return_value": 0.019406392694063926,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "XLV",
+        "label": "XLV ヘルスケア",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "AMEX:XLV",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "184.02",
+            "end_value": "182.52",
+            "return_value": -0.008151287903488751,
+            "sign": -1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "173.26",
+            "end_value": "182.52",
+            "return_value": 0.053445688560544845,
+            "sign": 1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "155.08",
+            "end_value": "182.52",
+            "return_value": 0.1769409337116327,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "XLY",
+        "label": "XLY 一般消費財",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "AMEX:XLY",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "117.33",
+            "end_value": "120.77",
+            "return_value": 0.029319014744737068,
+            "sign": 1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "116.46",
+            "end_value": "120.77",
+            "return_value": 0.037008414906405634,
+            "sign": 1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "119.495",
+            "end_value": "120.77",
+            "return_value": 0.01066990250638102,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "GOLD",
+        "label": "金",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "TVC:GOLD",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "3929.39",
+            "end_value": "3733.87",
+            "return_value": -0.04975835944001486,
+            "sign": -1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "4472.54",
+            "end_value": "3733.87",
+            "return_value": -0.1651567118460651,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "4202.42",
+            "end_value": "3733.87",
+            "return_value": -0.11149528129030416,
+            "sign": -1
+          }
+        ]
+      },
+      {
+        "asset": "WTI",
+        "label": "WTI原油",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "NYMEX:CL1!",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-03",
+            "start_date": "2026-11-03",
+            "start_value": "96.09",
+            "end_value": "84.36",
+            "return_value": -0.12207305650952233,
+            "sign": -1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-03",
+            "start_date": "2026-09-03",
+            "start_value": "91.3",
+            "end_value": "84.36",
+            "return_value": -0.076013143483023,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-03",
+            "start_date": "2025-12-03",
+            "start_value": "58.95",
+            "end_value": "84.36",
+            "return_value": 0.4310432569974555,
+            "sign": 1
+          }
+        ]
+      },
+      {
+        "asset": "BTC",
+        "label": "Bitcoin",
+        "file": "TradingView_市場監視.csv",
+        "symbol": "COINBASE:BTCUSD",
+        "field": "Close",
+        "cells": [
+          {
+            "months": 1,
+            "comparison_target": "2026-11-02",
+            "start_date": "2026-11-02",
+            "start_value": "76674.13",
+            "end_value": "58856.59",
+            "return_value": -0.23238007395714827,
+            "sign": -1
+          },
+          {
+            "months": 3,
+            "comparison_target": "2026-09-02",
+            "start_date": "2026-09-02",
+            "start_value": "77307.36",
+            "end_value": "58856.59",
+            "return_value": -0.23866770253181585,
+            "sign": -1
+          },
+          {
+            "months": 12,
+            "comparison_target": "2025-12-02",
+            "start_date": "2025-12-02",
+            "start_value": "91308.05",
+            "end_value": "58856.59",
+            "return_value": -0.3554063415000101,
+            "sign": -1
+          }
+        ],
+        "asof": "2026-12-02"
+      }
+    ],
+    "fingerprint": "2f42e6cf9073afaae9f86886c1d3737d208be3026c5751d36061e6c3f4941ef8"
+  },
+  "baseline": {
+    "definition": "calendar-month-on-or-before-price-ratio-v1",
     "asof": "2026-12-02",
     "rows": [
       {
@@ -618,625 +1238,6 @@
       }
     ],
     "fingerprint": "07feabbf05fde52e4695bd87b3dbfd44210aa2a35cbdb1f72df73f8c4fab8d71"
-  },
-  "baseline": {
-    "definition": "calendar-month-on-or-before-price-ratio-v1",
-    "asof": "2026-11-30",
-    "rows": [
-      {
-        "asset": "SPY",
-        "label": "SPY",
-        "file": "Yahoo_米国ETF株価.csv",
-        "symbol": "SPY",
-        "field": "AdjClose",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "755.719970703125",
-            "end_value": "732.9199829101562",
-            "return_value": -0.030169889214063772,
-            "sign": -1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "767.4442749023438",
-            "end_value": "732.9199829101562",
-            "return_value": -0.044986057126533086,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "676.0958251953125",
-            "end_value": "732.9199829101562",
-            "return_value": 0.0840474908988355,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "QQQ",
-        "label": "QQQ",
-        "file": "Yahoo_米国ETF株価.csv",
-        "symbol": "QQQ",
-        "field": "AdjClose",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "690.489990234375",
-            "end_value": "658.1500244140625",
-            "return_value": -0.04683625581499777,
-            "sign": -1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "715.6842651367188",
-            "end_value": "658.1500244140625",
-            "return_value": -0.08039053466079124,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "616.3540649414062",
-            "end_value": "658.1500244140625",
-            "return_value": 0.06781160675338394,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "SOX",
-        "label": "SOX",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "NASDAQ:SOX",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "10688.7996",
-            "end_value": "9438.7088",
-            "return_value": -0.11695333870793125,
-            "sign": -1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "11469.6619",
-            "end_value": "9438.7088",
-            "return_value": -0.17707174960405764,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "7025.1503",
-            "end_value": "9438.7088",
-            "return_value": 0.3435596957975404,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "XLB",
-        "label": "XLB 素材",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "AMEX:XLB",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "52.74",
-            "end_value": "51.84",
-            "return_value": -0.017064846416382253,
-            "sign": -1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "53.18",
-            "end_value": "51.84",
-            "return_value": -0.025197442647611885,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "44.7",
-            "end_value": "51.84",
-            "return_value": 0.1597315436241611,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "XLC",
-        "label": "XLC 通信",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "AMEX:XLC",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "99.9",
-            "end_value": "109.26",
-            "return_value": 0.0936936936936937,
-            "sign": 1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "112.99",
-            "end_value": "109.26",
-            "return_value": -0.033011770953181696,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "115.39",
-            "end_value": "109.26",
-            "return_value": -0.053124187537914896,
-            "sign": -1
-          }
-        ]
-      },
-      {
-        "asset": "XLE",
-        "label": "XLE エネルギー",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "AMEX:XLE",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "70.02",
-            "end_value": "62.22",
-            "return_value": -0.11139674378748929,
-            "sign": -1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "62.68",
-            "end_value": "62.22",
-            "return_value": -0.007338864071474154,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "45.225",
-            "end_value": "62.22",
-            "return_value": 0.375787728026534,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "XLF",
-        "label": "XLF 金融",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "AMEX:XLF",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "56.51",
-            "end_value": "56.87",
-            "return_value": 0.006370553884268271,
-            "sign": 1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "58.1",
-            "end_value": "56.87",
-            "return_value": -0.02117039586919105,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "53.33",
-            "end_value": "56.87",
-            "return_value": 0.06637914869679355,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "XLI",
-        "label": "XLI 資本財",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "AMEX:XLI",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "167.4",
-            "end_value": "166.95",
-            "return_value": -0.002688172043010753,
-            "sign": -1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "177.14",
-            "end_value": "166.95",
-            "return_value": -0.05752512137292537,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "153.69",
-            "end_value": "166.95",
-            "return_value": 0.08627757173531134,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "XLK",
-        "label": "XLK 情報技術",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "AMEX:XLK",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "179.51",
-            "end_value": "161.85",
-            "return_value": -0.098378920394407,
-            "sign": -1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "185.69",
-            "end_value": "161.85",
-            "return_value": -0.1283860197102698,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "143.11",
-            "end_value": "161.85",
-            "return_value": 0.1309482216476836,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "XLP",
-        "label": "XLP 生活必需品",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "AMEX:XLP",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "89.42",
-            "end_value": "91.21",
-            "return_value": 0.020017893088794453,
-            "sign": 1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "85.45",
-            "end_value": "91.21",
-            "return_value": 0.06740784084259802,
-            "sign": 1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "79.37",
-            "end_value": "91.21",
-            "return_value": 0.14917475116542775,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "XLRE",
-        "label": "XLRE 不動産",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "AMEX:XLRE",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "43.17",
-            "end_value": "43.69",
-            "return_value": 0.012045401899467222,
-            "sign": 1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "44.48",
-            "end_value": "43.69",
-            "return_value": -0.017760791366906475,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "41.67",
-            "end_value": "43.69",
-            "return_value": 0.04847612191024718,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "XLU",
-        "label": "XLU 公益",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "AMEX:XLU",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "43.43",
-            "end_value": "43.56",
-            "return_value": 0.0029933225880727607,
-            "sign": 1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "42.73",
-            "end_value": "43.56",
-            "return_value": 0.019424292066463844,
-            "sign": 1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "45.315",
-            "end_value": "43.56",
-            "return_value": -0.038728897715988087,
-            "sign": -1
-          }
-        ]
-      },
-      {
-        "asset": "XLV",
-        "label": "XLV ヘルスケア",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "AMEX:XLV",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "184.87",
-            "end_value": "183.3",
-            "return_value": -0.008492454156975172,
-            "sign": -1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "171.16",
-            "end_value": "183.3",
-            "return_value": 0.0709277868660902,
-            "sign": 1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "157.65",
-            "end_value": "183.3",
-            "return_value": 0.16270218839200762,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "XLY",
-        "label": "XLY 一般消費財",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "AMEX:XLY",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "115.38",
-            "end_value": "120.29",
-            "return_value": 0.042555035534754725,
-            "sign": 1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "117.21",
-            "end_value": "120.29",
-            "return_value": 0.0262776213633649,
-            "sign": 1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-28",
-            "start_value": "118.23",
-            "end_value": "120.29",
-            "return_value": 0.01742366573627675,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "GOLD",
-        "label": "金",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "TVC:GOLD",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "3875.19",
-            "end_value": "3626.321",
-            "return_value": -0.06422110915851868,
-            "sign": -1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "4453.67",
-            "end_value": "3626.321",
-            "return_value": -0.18576791724577707,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-27",
-            "start_value": "4218.55",
-            "end_value": "3626.321",
-            "return_value": -0.14038686278460608,
-            "sign": -1
-          }
-        ]
-      },
-      {
-        "asset": "WTI",
-        "label": "WTI原油",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "NYMEX:CL1!",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "104.12",
-            "end_value": "82.4",
-            "return_value": -0.2086054552439493,
-            "sign": -1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-28",
-            "start_value": "83.4",
-            "end_value": "82.4",
-            "return_value": -0.011990407673860911,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-27",
-            "start_value": "58.55",
-            "end_value": "82.4",
-            "return_value": 0.4073441502988898,
-            "sign": 1
-          }
-        ]
-      },
-      {
-        "asset": "BTC",
-        "label": "Bitcoin",
-        "file": "TradingView_市場監視.csv",
-        "symbol": "COINBASE:BTCUSD",
-        "field": "Close",
-        "cells": [
-          {
-            "months": 1,
-            "comparison_target": "2026-10-30",
-            "start_date": "2026-10-30",
-            "start_value": "77180.42",
-            "end_value": "59539.5",
-            "return_value": -0.22856729724974287,
-            "sign": -1
-          },
-          {
-            "months": 3,
-            "comparison_target": "2026-08-30",
-            "start_date": "2026-08-30",
-            "start_value": "77665.14",
-            "end_value": "59539.5",
-            "return_value": -0.23338192656319168,
-            "sign": -1
-          },
-          {
-            "months": 12,
-            "comparison_target": "2025-11-30",
-            "start_date": "2025-11-30",
-            "start_value": "90369.51",
-            "end_value": "59539.5",
-            "return_value": -0.34115499796336174,
-            "sign": -1
-          }
-        ]
-      }
-    ],
-    "fingerprint": "7682669888f017ef7d46ecf1ef5db5d892851fc15672ab020fd5247c6009b45b"
   },
   "history": [
     {
@@ -6190,6 +6191,625 @@
         }
       ],
       "fingerprint": "7682669888f017ef7d46ecf1ef5db5d892851fc15672ab020fd5247c6009b45b"
+    },
+    {
+      "definition": "calendar-month-on-or-before-price-ratio-v1",
+      "asof": "2026-12-02",
+      "rows": [
+        {
+          "asset": "SPY",
+          "label": "SPY",
+          "file": "Yahoo_米国ETF株価.csv",
+          "symbol": "SPY",
+          "field": "AdjClose",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "752.0999755859375",
+              "end_value": "738.8599853515625",
+              "return_value": -0.01760402960266039,
+              "sign": -1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "763.2646484375",
+              "end_value": "738.8599853515625",
+              "return_value": -0.031974051380339645,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "674.2557373046875",
+              "end_value": "738.8599853515625",
+              "return_value": 0.09581564452848129,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "QQQ",
+          "label": "QQQ",
+          "file": "Yahoo_米国ETF株価.csv",
+          "symbol": "QQQ",
+          "field": "AdjClose",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "681.0900268554688",
+              "end_value": "666.260009765625",
+              "return_value": -0.02177394544787662,
+              "sign": -1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "708.501708984375",
+              "end_value": "666.260009765625",
+              "return_value": -0.059621167716451595,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "619.0911865234375",
+              "end_value": "666.260009765625",
+              "return_value": 0.07619042924366003,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "SOX",
+          "label": "SOX",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "NASDAQ:SOX",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "10328.3287",
+              "end_value": "9626.7975",
+              "return_value": -0.06792301255865336,
+              "sign": -1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "11339.2536",
+              "end_value": "9626.7975",
+              "return_value": -0.1510201782593521,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "7149.4713",
+              "end_value": "9626.7975",
+              "return_value": 0.34650481078230216,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "XLB",
+          "label": "XLB 素材",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "AMEX:XLB",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "53.67",
+              "end_value": "51.56",
+              "return_value": -0.0393143283025899,
+              "sign": -1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "52.95",
+              "end_value": "51.56",
+              "return_value": -0.026251180358829083,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "44.185",
+              "end_value": "51.56",
+              "return_value": 0.16691184791218738,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "XLC",
+          "label": "XLC 通信",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "AMEX:XLC",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "100.26",
+              "end_value": "110.57",
+              "return_value": 0.1028326351486136,
+              "sign": 1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "112.42",
+              "end_value": "110.57",
+              "return_value": -0.016456146593132895,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "115.23",
+              "end_value": "110.57",
+              "return_value": -0.040440857415603576,
+              "sign": -1
+            }
+          ]
+        },
+        {
+          "asset": "XLE",
+          "label": "XLE エネルギー",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "AMEX:XLE",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "67.25",
+              "end_value": "63.64",
+              "return_value": -0.053680297397769514,
+              "sign": -1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "65.1",
+              "end_value": "63.64",
+              "return_value": -0.022427035330261136,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "45.07",
+              "end_value": "63.64",
+              "return_value": 0.4120257377412913,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "XLF",
+          "label": "XLF 金融",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "AMEX:XLF",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "57.56",
+              "end_value": "57.21",
+              "return_value": -0.006080611535788742,
+              "sign": -1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "57.66",
+              "end_value": "57.21",
+              "return_value": -0.007804370447450572,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "52.84",
+              "end_value": "57.21",
+              "return_value": 0.08270249810749432,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "XLI",
+          "label": "XLI 資本財",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "AMEX:XLI",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "169.71",
+              "end_value": "170.88",
+              "return_value": 0.006894113487714336,
+              "sign": 1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "172.78",
+              "end_value": "170.88",
+              "return_value": -0.010996643129991898,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "152.76",
+              "end_value": "170.88",
+              "return_value": 0.11861743912018853,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "XLK",
+          "label": "XLK 情報技術",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "AMEX:XLK",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "174.22",
+              "end_value": "164.07",
+              "return_value": -0.05825967167948571,
+              "sign": -1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "183.6",
+              "end_value": "164.07",
+              "return_value": -0.10637254901960784,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "144.65",
+              "end_value": "164.07",
+              "return_value": 0.13425509851365364,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "XLP",
+          "label": "XLP 生活必需品",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "AMEX:XLP",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "90.83",
+              "end_value": "91.67",
+              "return_value": 0.009248045799845866,
+              "sign": 1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "85.53",
+              "end_value": "91.67",
+              "return_value": 0.07178767683853618,
+              "sign": 1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "78.77",
+              "end_value": "91.67",
+              "return_value": 0.16376793195378953,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "XLRE",
+          "label": "XLRE 不動産",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "AMEX:XLRE",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "43.64",
+              "end_value": "43.79",
+              "return_value": 0.0034372135655362053,
+              "sign": 1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "43.73",
+              "end_value": "43.79",
+              "return_value": 0.001372055796935742,
+              "sign": 1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "40.99",
+              "end_value": "43.79",
+              "return_value": 0.06830934374237618,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "XLU",
+          "label": "XLU 公益",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "AMEX:XLU",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "43.67",
+              "end_value": "44.5",
+              "return_value": 0.01900618273414243,
+              "sign": 1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "42.67",
+              "end_value": "44.5",
+              "return_value": 0.042887274431685024,
+              "sign": 1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "43.94",
+              "end_value": "44.5",
+              "return_value": 0.012744651797906235,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "XLV",
+          "label": "XLV ヘルスケア",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "AMEX:XLV",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "184.6",
+              "end_value": "183.84",
+              "return_value": -0.004117009750812568,
+              "sign": -1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "172.95",
+              "end_value": "183.84",
+              "return_value": 0.06296617519514311,
+              "sign": 1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "154.36",
+              "end_value": "183.84",
+              "return_value": 0.19098211972013476,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "XLY",
+          "label": "XLY 一般消費財",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "AMEX:XLY",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "118.16",
+              "end_value": "121.36",
+              "return_value": 0.027081922816519974,
+              "sign": 1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "114.86",
+              "end_value": "121.36",
+              "return_value": 0.05659063207382901,
+              "sign": 1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "118.22",
+              "end_value": "121.36",
+              "return_value": 0.026560649636271357,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "GOLD",
+          "label": "金",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "TVC:GOLD",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "3946.43",
+              "end_value": "3658.32",
+              "return_value": -0.07300522244154843,
+              "sign": -1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "4391.62",
+              "end_value": "3658.32",
+              "return_value": -0.16697710639809454,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "4205.745",
+              "end_value": "3658.32",
+              "return_value": -0.13016124372733012,
+              "sign": -1
+            }
+          ]
+        },
+        {
+          "asset": "WTI",
+          "label": "WTI原油",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "NYMEX:CL1!",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "96.46",
+              "end_value": "86.99",
+              "return_value": -0.09817540949616421,
+              "sign": -1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "91.01",
+              "end_value": "86.99",
+              "return_value": -0.044170970223052414,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "58.64",
+              "end_value": "86.99",
+              "return_value": 0.48345839017735337,
+              "sign": 1
+            }
+          ]
+        },
+        {
+          "asset": "BTC",
+          "label": "Bitcoin",
+          "file": "TradingView_市場監視.csv",
+          "symbol": "COINBASE:BTCUSD",
+          "field": "Close",
+          "cells": [
+            {
+              "months": 1,
+              "comparison_target": "2026-11-02",
+              "start_date": "2026-11-02",
+              "start_value": "76674.13",
+              "end_value": "58856.59",
+              "return_value": -0.23238007395714827,
+              "sign": -1
+            },
+            {
+              "months": 3,
+              "comparison_target": "2026-09-02",
+              "start_date": "2026-09-02",
+              "start_value": "77307.36",
+              "end_value": "58856.59",
+              "return_value": -0.23866770253181585,
+              "sign": -1
+            },
+            {
+              "months": 12,
+              "comparison_target": "2025-12-02",
+              "start_date": "2025-12-02",
+              "start_value": "91308.05",
+              "end_value": "58856.59",
+              "return_value": -0.3554063415000101,
+              "sign": -1
+            }
+          ]
+        }
+      ],
+      "fingerprint": "07feabbf05fde52e4695bd87b3dbfd44210aa2a35cbdb1f72df73f8c4fab8d71"
     }
   ],
   "comparison": "previous committed publication, same definition/source/field; raw unrounded sign",

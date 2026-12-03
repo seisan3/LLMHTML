@@ -1,17 +1,17 @@
 {
-  "asof": "2026-12-02",
-  "snapshot": "snapshot-20261202.json",
+  "asof": "2026-12-03",
+  "snapshot": "snapshot-20261203.json",
   "cards": [
     {
       "symbol": "CBOE:VIX",
-      "date": "2026-12-02",
-      "value": 18.38,
-      "previous_date": "2026-12-01",
-      "delta": -0.8800000000000026,
+      "date": "2026-12-03",
+      "value": 18.46,
+      "previous_date": "2026-12-02",
+      "delta": 0.08000000000000185,
       "unit": "%",
       "change_5_sessions": {
-        "value": -7.98,
-        "comparison_date": "2026-11-24",
+        "value": -9.829999999999998,
+        "comparison_date": "2026-11-25",
         "unit": "pp"
       },
       "level_gauge": {
@@ -45,56 +45,56 @@
     },
     {
       "symbol": "CBOE:SKEW",
-      "date": "2026-12-02",
-      "value": 152.8,
-      "previous_date": "2026-12-01",
-      "delta": 0.21999999999999886,
+      "date": "2026-12-03",
+      "value": 155.07,
+      "previous_date": "2026-12-02",
+      "delta": 2.269999999999982,
       "unit": "pt",
-      "percentile": 86.14891913530825,
-      "rank_history_start": "2021-12-02",
-      "rank_history_end": "2026-12-01",
+      "percentile": 90.07205764611689,
+      "rank_history_start": "2021-12-03",
+      "rank_history_end": "2026-12-02",
       "rank_history_n": 1249,
       "rank_window_years": 5,
       "percentiles": {
         "1": {
-          "percentile": 89.2,
-          "rank_history_start": "2025-12-02",
-          "rank_history_end": "2026-12-01",
+          "percentile": 94.8,
+          "rank_history_start": "2025-12-03",
+          "rank_history_end": "2026-12-02",
           "rank_history_n": 250,
           "rank_window_years": 1
         },
         "3": {
-          "percentile": 78.1793842034806,
+          "percentile": 84.22459893048128,
           "rank_history_start": "2023-12-04",
-          "rank_history_end": "2026-12-01",
-          "rank_history_n": 747,
+          "rank_history_end": "2026-12-02",
+          "rank_history_n": 748,
           "rank_window_years": 3
         },
         "5": {
-          "percentile": 86.14891913530825,
-          "rank_history_start": "2021-12-02",
-          "rank_history_end": "2026-12-01",
+          "percentile": 90.07205764611689,
+          "rank_history_start": "2021-12-03",
+          "rank_history_end": "2026-12-02",
           "rank_history_n": 1249,
           "rank_window_years": 5
         }
       },
       "rank_definition": "100 * count(prior value <= current value) / prior count; excludes current date",
       "change_5_sessions": {
-        "value": 13.640000000000015,
-        "comparison_date": "2026-11-24",
+        "value": 13.009999999999991,
+        "comparison_date": "2026-11-25",
         "unit": "pt"
       }
     },
     {
       "symbol": "CBOE:VVIX",
-      "date": "2026-12-02",
-      "value": 86.95,
-      "previous_date": "2026-12-01",
-      "delta": -2.980000000000004,
+      "date": "2026-12-03",
+      "value": 88.18,
+      "previous_date": "2026-12-02",
+      "delta": 1.230000000000004,
       "unit": "pt",
       "change_5_sessions": {
-        "value": -27.11999999999999,
-        "comparison_date": "2026-11-24",
+        "value": -27.19999999999999,
+        "comparison_date": "2026-11-25",
         "unit": "pt"
       },
       "level_gauge": {
@@ -128,98 +128,98 @@
     },
     {
       "symbol": "CBOE:COR1M",
-      "date": "2026-12-02",
-      "value": 12.38,
-      "previous_date": "2026-12-01",
-      "delta": -2.039999999999999,
+      "date": "2026-12-03",
+      "value": 11.36,
+      "previous_date": "2026-12-02",
+      "delta": -1.0200000000000014,
       "unit": "%",
-      "percentile": 27.830940988835724,
-      "rank_history_start": "2021-12-02",
-      "rank_history_end": "2026-12-01",
+      "percentile": 22.647527910685806,
+      "rank_history_start": "2021-12-03",
+      "rank_history_end": "2026-12-02",
       "rank_history_n": 1254,
       "rank_window_years": 5,
       "percentiles": {
         "1": {
-          "percentile": 64.9402390438247,
-          "rank_history_start": "2025-12-02",
-          "rank_history_end": "2026-12-01",
+          "percentile": 56.97211155378486,
+          "rank_history_start": "2025-12-03",
+          "rank_history_end": "2026-12-02",
           "rank_history_n": 251,
           "rank_window_years": 1
         },
         "3": {
-          "percentile": 44.87350199733688,
+          "percentile": 36.3031914893617,
           "rank_history_start": "2023-12-04",
-          "rank_history_end": "2026-12-01",
-          "rank_history_n": 751,
+          "rank_history_end": "2026-12-02",
+          "rank_history_n": 752,
           "rank_window_years": 3
         },
         "5": {
-          "percentile": 27.830940988835724,
-          "rank_history_start": "2021-12-02",
-          "rank_history_end": "2026-12-01",
+          "percentile": 22.647527910685806,
+          "rank_history_start": "2021-12-03",
+          "rank_history_end": "2026-12-02",
           "rank_history_n": 1254,
           "rank_window_years": 5
         }
       },
       "rank_definition": "100 * count(prior value <= current value) / prior count; excludes current date",
       "change_5_sessions": {
-        "value": -12.24,
-        "comparison_date": "2026-11-24",
+        "value": -14.09,
+        "comparison_date": "2026-11-25",
         "unit": "pp"
       }
     },
     {
       "symbol": "CBOE:COR3M",
-      "date": "2026-12-02",
-      "value": 13.93,
-      "previous_date": "2026-12-01",
-      "delta": -1.2100000000000009,
+      "date": "2026-12-03",
+      "value": 12.89,
+      "previous_date": "2026-12-02",
+      "delta": -1.0399999999999991,
       "unit": "%",
-      "percentile": 22.966507177033492,
-      "rank_history_start": "2021-12-02",
-      "rank_history_end": "2026-12-01",
+      "percentile": 17.1451355661882,
+      "rank_history_start": "2021-12-03",
+      "rank_history_end": "2026-12-02",
       "rank_history_n": 1254,
       "rank_window_years": 5,
       "percentiles": {
         "1": {
-          "percentile": 63.34661354581673,
-          "rank_history_start": "2025-12-02",
-          "rank_history_end": "2026-12-01",
+          "percentile": 51.39442231075697,
+          "rank_history_start": "2025-12-03",
+          "rank_history_end": "2026-12-02",
           "rank_history_n": 251,
           "rank_window_years": 1
         },
         "3": {
-          "percentile": 38.348868175765645,
+          "percentile": 28.590425531914892,
           "rank_history_start": "2023-12-04",
-          "rank_history_end": "2026-12-01",
-          "rank_history_n": 751,
+          "rank_history_end": "2026-12-02",
+          "rank_history_n": 752,
           "rank_window_years": 3
         },
         "5": {
-          "percentile": 22.966507177033492,
-          "rank_history_start": "2021-12-02",
-          "rank_history_end": "2026-12-01",
+          "percentile": 17.1451355661882,
+          "rank_history_start": "2021-12-03",
+          "rank_history_end": "2026-12-02",
           "rank_history_n": 1254,
           "rank_window_years": 5
         }
       },
       "rank_definition": "100 * count(prior value <= current value) / prior count; excludes current date",
       "change_5_sessions": {
-        "value": -8.059999999999999,
-        "comparison_date": "2026-11-24",
+        "value": -9.29,
+        "comparison_date": "2026-11-25",
         "unit": "pp"
       }
     },
     {
       "symbol": "INDEX:S5TH",
-      "date": "2026-12-02",
-      "value": 60.83,
-      "previous_date": "2026-12-01",
-      "delta": 2.3900000000000006,
+      "date": "2026-12-03",
+      "value": 61.82,
+      "previous_date": "2026-12-02",
+      "delta": 0.990000000000002,
       "unit": "%",
       "change_5_sessions": {
-        "value": 7.359999999999999,
-        "comparison_date": "2026-11-24",
+        "value": 6.759999999999998,
+        "comparison_date": "2026-11-25",
         "unit": "pp"
       },
       "level_gauge": {
@@ -253,10 +253,6 @@
     }
   ],
   "spy_rsp_ratio": [
-    [
-      "2024-12-02",
-      3.2253807106598984
-    ],
     [
       "2024-12-03",
       3.241251610133104
@@ -2260,13 +2256,13 @@
     [
       "2026-12-02",
       3.3642655495856477
+    ],
+    [
+      "2026-12-03",
+      3.3608256797308353
     ]
   ],
   "breadth_200dma": [
-    [
-      "2024-12-02",
-      75.94
-    ],
     [
       "2024-12-03",
       73.95
@@ -4270,13 +4266,13 @@
     [
       "2026-12-02",
       60.83
+    ],
+    [
+      "2026-12-03",
+      61.82
     ]
   ],
   "cor1m": [
-    [
-      "2024-12-02",
-      10.73
-    ],
     [
       "2024-12-03",
       11.05
@@ -6280,13 +6276,13 @@
     [
       "2026-12-02",
       12.38
+    ],
+    [
+      "2026-12-03",
+      11.36
     ]
   ],
   "cor3m": [
-    [
-      "2024-12-02",
-      11.76
-    ],
     [
       "2024-12-03",
       11.89
@@ -8290,19 +8286,19 @@
     [
       "2026-12-02",
       13.93
+    ],
+    [
+      "2026-12-03",
+      12.89
     ]
   ],
   "hy_credit": {
     "symbol": "FRED:BAMLH0A0HYM2",
-    "asof": "2026-12-01",
-    "value_bp": 351.0,
-    "comparison_date": "2026-11-02",
+    "asof": "2026-12-02",
+    "value_bp": 348.0,
+    "comparison_date": "2026-11-03",
     "change_20_sessions_bp": 8.0,
     "history_bp": [
-      [
-        "2024-12-02",
-        268.0
-      ],
       [
         "2024-12-03",
         266.0
@@ -10390,10 +10386,14 @@
       [
         "2026-12-01",
         351.0
+      ],
+      [
+        "2026-12-02",
+        348.0
       ]
     ],
-    "plot_common_start": "2024-12-02",
-    "plot_common_end": "2026-12-01",
+    "plot_common_start": "2024-12-03",
+    "plot_common_end": "2026-12-02",
     "unit_conversion": "FRED percentage points * 100 = basis points"
   },
   "holdings_asof": "2026-09-11",
@@ -10492,31 +10492,31 @@
   "contribution_definition": "end_weight_pct / 100 * adjusted_close_20_session_return_pct; approximate, not official attribution",
   "dashboard_chart_window": {
     "years": 2,
-    "requested_start": "2024-12-02",
-    "asof": "2026-12-02",
+    "requested_start": "2024-12-03",
+    "asof": "2026-12-03",
     "charts": [
       {
         "title": "SPY / RSP：加重方法の差",
-        "start": "2024-12-02",
-        "end": "2026-12-02",
+        "start": "2024-12-03",
+        "end": "2026-12-03",
         "observations": 502
       },
       {
         "title": "200日線超の銘柄比率",
-        "start": "2024-12-02",
-        "end": "2026-12-02",
+        "start": "2024-12-03",
+        "end": "2026-12-03",
         "observations": 502
       },
       {
         "title": "予想相関：1か月・3か月",
-        "start": "2024-12-02",
-        "end": "2026-12-02",
+        "start": "2024-12-03",
+        "end": "2026-12-03",
         "observations": 502
       },
       {
         "title": "HY信用スプレッドとSPY",
-        "start": "2024-12-02",
-        "end": "2026-12-01",
+        "start": "2024-12-03",
+        "end": "2026-12-02",
         "observations": 501
       }
     ]
