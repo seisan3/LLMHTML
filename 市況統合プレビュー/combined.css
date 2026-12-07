@@ -3,3 +3,42 @@
 #sector-rotation .sr-period-divider{stroke:#8e7c63;stroke-width:1;stroke-dasharray:4 3;opacity:.75;pointer-events:none}
 #sector-rotation .spy-grid{stroke:#dfd8cd;stroke-width:1}#sector-rotation .spy-week-line{fill:none;stroke:#155d91;stroke-width:2.2}#sector-rotation .spy-week-point{fill:#155d91;stroke:#fff;stroke-width:1}#sector-rotation .context-title{font-weight:700;fill:#24333c}
 *{box-sizing:border-box}html{background:#eef1f3}body{max-width:1180px;margin:auto;padding:32px clamp(16px,4vw,48px);background:#fffdf9;color:var(--ink);font-family:"Yu Mincho",serif;line-height:1.75}header,section{border-top:1px solid var(--line);padding-top:20px;margin:24px 0}header{border-top:0}h1,h2,h3,h4,nav,button,label{font-family:var(--sans)}h1{font-size:clamp(28px,4vw,40px)}h2{font-size:24px}nav{display:flex;gap:12px 22px;flex-wrap:wrap;margin:18px 0}a{color:#155d91}figure{min-width:0;margin:22px 0;padding:16px;background:#f1f2f2;border-top:2px solid #155d91}figcaption,.small{font-size:12px;color:var(--muted)}footer{margin-top:40px;color:var(--muted);font-size:12px}#percentile-trial .percentile-card .format-guide{margin-top:8px}#sector-rotation .sr-reading{font-size:13px}.chart-grid,.pair-grid{min-width:0}#display-formats .format-plots{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:700px){body{padding:20px 14px}#display-formats .format-plots{grid-template-columns:minmax(0,1fr)}figure{padding:9px}h2{font-size:21px}}
+
+.monitor-nav { display: grid; grid-template-columns: auto auto 1fr; align-items: start; gap: 1rem 2rem; padding: .8rem 0 1rem; border-block: 1px solid #d4dcd7; }
+.monitor-nav > div { display: flex; align-content: start; gap: .15rem .9rem; flex-wrap: wrap; }
+.monitor-nav .nav-label { flex: 0 0 100%; color: #455959; font-size: .78rem; font-weight: 700; }
+.market-readings { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); margin: 0; gap: .65rem; }
+.market-reading { padding: .75rem .95rem; background: #eef2ef; border-top: 2px solid #345e57; font-family: var(--sans); }
+.market-reading dt { font-weight: 700; }
+.market-reading small { color: #536360; font-size: .72rem; }
+.market-reading dd { margin: .2rem 0 0; }
+.market-reading dd > * { display: block; }
+.market-reading strong { font-size: clamp(1.15rem,2.2vw,1.65rem); font-variant-numeric: tabular-nums; }
+.market-reading span,.market-reading time { font-size: .78rem; }
+.market-reading time { color: #536360; }
+#systematic-flows table,#risk-parity table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+#systematic-flows th,#systematic-flows td,#risk-parity th,#risk-parity td { padding: .45rem .55rem; border-bottom: 1px solid #d4dcd7; }
+#systematic-flows thead,#risk-parity thead { background: #eaf0ed; }
+#systematic-flows details,#risk-parity details { margin-block: .8rem; }
+@media(max-width:700px) { .monitor-nav { grid-template-columns: 1fr; gap: .55rem; } .market-readings { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+.monitor-head { display:grid; grid-template-columns:1fr auto; align-items:baseline; gap:.15rem .75rem; margin:0; padding:0; }
+.monitor-head h1,.monitor-head p { margin:0; }
+.monitor-head > a { font-family:var(--sans); font-size:.85rem; }
+.monitor-head > p { grid-column:1/-1; max-width:none; font-size:.85rem; color:#536360; }
+.monitor-nav a { font-size:.87rem; }
+main { padding-inline:0; }
+#systematic-flows .decision-table th,#systematic-flows .decision-table td { vertical-align:top; text-align:left; }
+#systematic-flows .decision-table thead th { font-size:.84rem; }
+@media(max-width:700px) {
+  #systematic-flows .decision-table thead { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
+  #systematic-flows .decision-table,#systematic-flows .decision-table tbody { display:block; }
+  #systematic-flows .decision-table tbody tr { display:grid; grid-template-columns:1fr 1fr; margin-bottom:1rem; border:1px solid #cbd6cf; }
+  #systematic-flows .decision-table tbody th { grid-column:1/-1; background:#eaf0ed; }
+  #systematic-flows .decision-table td { min-width:0; }
+  #systematic-flows .decision-table td:nth-child(n+4) { grid-column:1/-1; }
+  #systematic-flows .decision-table td::before { display:block; font:.76rem/1.6 var(--sans); color:#536360; }
+  #systematic-flows .decision-table td:nth-child(2)::before { content:"引け後保有"; }
+  #systematic-flows .decision-table td:nth-child(3)::before { content:"執行条件適用前の仮目標"; }
+  #systematic-flows .decision-table td:nth-child(4)::before { content:"当日のモデル売買"; }
+  #systematic-flows .decision-table td:nth-child(5)::before { content:"執行条件・次の取引"; }
+}
