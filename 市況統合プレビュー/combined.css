@@ -31,3 +31,4 @@ main { padding-inline:0; }
 #systematic-flows .position-table :is(th,td) { padding:.35rem .6rem; text-align:right; }
 #systematic-flows .position-table th:first-child { text-align:left; }
 #systematic-flows .position-table td { white-space:nowrap; }
+#systematic-flows .position-table,#risk-parity table { min-width:0; }
