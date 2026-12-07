@@ -27,18 +27,7 @@
 .monitor-head > p { grid-column:1/-1; max-width:none; font-size:.85rem; color:#536360; }
 .monitor-nav a { font-size:.87rem; }
 main { padding-inline:0; }
-#systematic-flows .decision-table th,#systematic-flows .decision-table td { vertical-align:top; text-align:left; }
-#systematic-flows .decision-table thead th { font-size:.84rem; }
-@media(max-width:700px) {
-  #systematic-flows .decision-table thead { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
-  #systematic-flows .decision-table,#systematic-flows .decision-table tbody { display:block; }
-  #systematic-flows .decision-table tbody tr { display:grid; grid-template-columns:1fr 1fr; margin-bottom:1rem; border:1px solid #cbd6cf; }
-  #systematic-flows .decision-table tbody th { grid-column:1/-1; background:#eaf0ed; }
-  #systematic-flows .decision-table td { min-width:0; }
-  #systematic-flows .decision-table td:nth-child(n+4) { grid-column:1/-1; }
-  #systematic-flows .decision-table td::before { display:block; font:.76rem/1.6 var(--sans); color:#536360; }
-  #systematic-flows .decision-table td:nth-child(2)::before { content:"引け後保有"; }
-  #systematic-flows .decision-table td:nth-child(3)::before { content:"執行条件適用前の仮目標"; }
-  #systematic-flows .decision-table td:nth-child(4)::before { content:"当日のモデル売買"; }
-  #systematic-flows .decision-table td:nth-child(5)::before { content:"執行条件・次の取引"; }
-}
+#systematic-flows .position-table { width:100%; max-width:48rem; }
+#systematic-flows .position-table :is(th,td) { padding:.35rem .6rem; text-align:right; }
+#systematic-flows .position-table th:first-child { text-align:left; }
+#systematic-flows .position-table td { white-space:nowrap; }
