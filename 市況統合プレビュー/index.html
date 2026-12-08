@@ -1,17 +1,40 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>市況総合</title><link rel="stylesheet" href="daily.css?v=fef3e2ef0a25"><link rel="stylesheet" href="preview.css?v=832097c85473"><link rel="stylesheet" href="display-formats.css?v=0312ccc1e8c5"><link rel="stylesheet" href="sector-rotation.css?v=be32b7b59059"><link rel="stylesheet" href="sector-rotation-overview.css?v=e50918e3a82a"><link rel="stylesheet" href="combined.css?v=98194d31469a"><link rel="stylesheet" href="aqr-trend.css?v=f04a71a03792"></head><body data-market-asof="2026-12-08"><header class="monitor-head"><h1>市況総合</h1><a href="../index.html">レポート一覧</a><p>詳細チャート 2026-12-08完了足 ／ 業種ローテーション 2026-12-04完了週 ／ HY OAS 2026-12-07観測</p></header><nav class="monitor-nav" aria-label="目次"><div><span class="nav-label">運用ルール別の推計</span><a href="#systematic-flows">推定ポジション</a><a href="#risk-parity">リスクパリティ・固定60/40</a></div><div><span class="nav-label">市場</span><a href="#market-overview">値動き</a></div><div><span class="nav-label">市場の内訳</span><a href="#aqr-trend">トレンド</a><a href="#spy">SPY</a><a href="#sox">SOX</a><a href="#ratios">株式内部</a><a href="#sector-rotation">業種ヒートマップ</a><a href="#sector-cycles">業種ローテーション</a><a href="#display-formats">リスク指標</a></div></nav><main><!-- systematic-flows:start -->
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>市況総合</title><link rel="stylesheet" href="daily.css?v=fef3e2ef0a25"><link rel="stylesheet" href="preview.css?v=832097c85473"><link rel="stylesheet" href="display-formats.css?v=0312ccc1e8c5"><link rel="stylesheet" href="sector-rotation.css?v=be32b7b59059"><link rel="stylesheet" href="sector-rotation-overview.css?v=e50918e3a82a"><link rel="stylesheet" href="combined.css?v=b6f1af728bcd"><link rel="stylesheet" href="aqr-trend.css?v=f04a71a03792"></head><body data-market-asof="2026-12-08"><header class="monitor-head"><h1>市況総合</h1><a href="../index.html">レポート一覧</a><p>詳細チャート 2026-12-08完了足 ／ 業種ローテーション 2026-12-04完了週 ／ HY OAS 2026-12-07観測</p></header><nav class="monitor-nav" aria-label="目次"><div><span class="nav-label">運用ルール別の推計</span><a href="#systematic-flows">推定ポジション</a><a href="#risk-parity">リスクパリティ・固定60/40</a></div><div><span class="nav-label">市場</span><a href="#market-overview">値動き</a></div><div><span class="nav-label">市場の内訳</span><a href="#aqr-trend">トレンド</a><a href="#spy">SPY</a><a href="#sox">SOX</a><a href="#ratios">株式内部</a><a href="#sector-rotation">業種ヒートマップ</a><a href="#sector-cycles">業種ローテーション</a><a href="#display-formats">リスク指標</a></div></nav><main><!-- systematic-flows:start -->
 <section id="systematic-flows" aria-labelledby="systematic-flows-title">
 <h2 id="systematic-flows-title">モデルの推定ポジション</h2>
-<p>2026-12-08 引け。＋はロング、−はショート。前日比は前営業日引けからの保有比率の変化（ポイント）です。</p>
-<h3>Nasdaq-100</h3>
-<div><table class="position-table"><thead><tr><th scope="col">モデル</th><th scope="col">推定ポジション</th><th scope="col">前日比</th></tr></thead><tbody>
-<tr><th scope="row">CTA 短期重視・日次型</th><td>-8.05%</td><td>+7.71 pp</td></tr>
-<tr><th scope="row">CTA 等配分・月次型</th><td>-9.24%</td><td>-0.08 pp</td></tr>
-<tr><th scope="row">CTA 反転バッファ型</th><td>+27.92%</td><td>+0.23 pp</td></tr>
-<tr><th scope="row">ボラコン 日次型</th><td>+25.75%</td><td>-0.12 pp</td></tr>
-<tr><th scope="row">ボラコン 5%バッファ型</th><td>+24.37%</td><td>+2.59 pp</td></tr>
-<tr><th scope="row">ボラコン Nasdaq 40型</th><td>+102.00%</td><td>+1.00 pp</td></tr>
+<p>2026-12-08 引け。緑はロング、赤はショート。前日比は前営業日引けとの差（ポイント）。</p>
+<div class="position-table-wrap"><table class="position-table"><thead><tr><th scope="col" rowspan="2">モデル</th>
+<th scope="colgroup" colspan="2" title="Nasdaq-100">Nasdaq-100</th>
+<th scope="colgroup" colspan="2" title="PHLX Semiconductor Sector（SOX）">SOX</th>
+</tr><tr>
+<th scope="col">ポジション<br>(%)</th><th scope="col">前日比<br>(pp)</th>
+<th scope="col">ポジション<br>(%)</th><th scope="col">前日比<br>(pp)</th>
+</tr></thead><tbody>
+<tr><th scope="row">CTA 短期重視・日次型</th>
+<td class="position-value negative light">-8.05</td><td class="position-change">+7.71</td>
+<td class="position-value negative light">-2.65</td><td class="position-change">+2.72</td>
+</tr>
+<tr><th scope="row">CTA 等配分・月次型</th>
+<td class="position-value negative light">-9.24</td><td class="position-change">-0.08</td>
+<td class="position-value negative light">-4.04</td><td class="position-change">+0.03</td>
+</tr>
+<tr><th scope="row">CTA 反転バッファ型</th>
+<td class="position-value positive medium">+27.92</td><td class="position-change">+0.23</td>
+<td class="position-value positive light">+12.55</td><td class="position-change">-0.08</td>
+</tr>
+<tr><th scope="row">ボラコン 日次型</th>
+<td class="position-value positive medium">+25.75</td><td class="position-change">-0.12</td>
+<td class="position-value positive light">+11.83</td><td class="position-change">-0.21</td>
+</tr>
+<tr><th scope="row">ボラコン 5%バッファ型</th>
+<td class="position-value positive medium">+24.37</td><td class="position-change">+2.59</td>
+<td class="position-value positive light">+11.28</td><td class="position-change">+0.47</td>
+</tr>
+<tr><th scope="row">ボラコン Nasdaq 40型</th>
+<td class="position-value positive strong">+102.00</td><td class="position-change">+1.00</td>
+<td class="position-value positive medium">+46.00</td><td class="position-change">+0.00</td>
+</tr>
 </tbody></table></div>
-<details><summary>モデルの計算方法</summary><p>CTAとNasdaq 40型は先物超過収益指数（NDXNQER）、他の2つのボラコンは配当込み指数（XNDX）を使用。</p><ul>
+<details><summary>Nasdaq-100のモデルの計算方法</summary><p>CTAとNasdaq 40型は先物超過収益指数（NDXNQER）、他の2つのボラコンは配当込み指数（XNDX）を使用。</p><ul>
 <li><strong>CTA 短期重視・日次型</strong>（CTA）：21・63・252営業日の連続信号を60・30・10%で合成。翌営業日引けに反映。反応速度を変える考え方はMan AHL等の公開実務に対応し、60・30・10%の重みは独自仮定。 基準日：2026-12-07。</li>
 <li><strong>CTA 等配分・月次型</strong>（CTA）：AQRの研究に倣い21・63・252営業日の騰落の符号を等配分。月末の信号を翌営業日引けに反映。リスク配分は本試算のEWMA。</li>
 <li><strong>CTA 反転バッファ型</strong>（CTA）：S&amp;Pの126日・252日平均と±1%の反転ルールを適用。反転時または月末に調整。リスク配分は本試算のEWMA。</li>
@@ -19,16 +42,7 @@
 <li><strong>ボラコン 5%バッファ型</strong>（Volatility Control）：MSCIの20・60日ボラの大きい方。目標10%、上限150%。配分の相対差が5%超なら2営業日後に適用。 基準日：2026-12-04。</li>
 <li><strong>ボラコン Nasdaq 40型</strong>（Volatility Control）：Nasdaq方式の半減期6.5日・10日の小さい方。目標40%、上限400%、変更上限20ポイント。翌営業日引けに適用。 基準日：2026-12-07。</li>
 </ul></details>
-<h3>PHLX Semiconductor Sector（SOX）</h3>
-<div><table class="position-table"><thead><tr><th scope="col">モデル</th><th scope="col">推定ポジション</th><th scope="col">前日比</th></tr></thead><tbody>
-<tr><th scope="row">CTA 短期重視・日次型</th><td>-2.65%</td><td>+2.72 pp</td></tr>
-<tr><th scope="row">CTA 等配分・月次型</th><td>-4.04%</td><td>+0.03 pp</td></tr>
-<tr><th scope="row">CTA 反転バッファ型</th><td>+12.55%</td><td>-0.08 pp</td></tr>
-<tr><th scope="row">ボラコン 日次型</th><td>+11.83%</td><td>-0.21 pp</td></tr>
-<tr><th scope="row">ボラコン 5%バッファ型</th><td>+11.28%</td><td>+0.47 pp</td></tr>
-<tr><th scope="row">ボラコン Nasdaq 40型</th><td>+46.00%</td><td>+0.00 pp</td></tr>
-</tbody></table></div>
-<details><summary>モデルの計算方法</summary><p>全モデルで配当込み指数（XSOX）を使用。SOXへの直接注文を裏付ける運用開示は未照合。</p><ul>
+<details><summary>PHLX Semiconductor Sector（SOX）のモデルの計算方法</summary><p>全モデルで配当込み指数（XSOX）を使用。SOXへの直接注文を裏付ける運用開示は未照合。</p><ul>
 <li><strong>CTA 短期重視・日次型</strong>（CTA）：21・63・252営業日の連続信号を60・30・10%で合成。翌営業日引けに反映。反応速度を変える考え方はMan AHL等の公開実務に対応し、60・30・10%の重みは独自仮定。 基準日：2026-12-07。</li>
 <li><strong>CTA 等配分・月次型</strong>（CTA）：AQRの研究に倣い21・63・252営業日の騰落の符号を等配分。月末の信号を翌営業日引けに反映。リスク配分は本試算のEWMA。</li>
 <li><strong>CTA 反転バッファ型</strong>（CTA）：S&amp;Pの126日・252日平均と±1%の反転ルールを適用。反転時または月末に調整。リスク配分は本試算のEWMA。</li>

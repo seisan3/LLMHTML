@@ -27,8 +27,29 @@
 .monitor-head > p { grid-column:1/-1; max-width:none; font-size:.85rem; color:#536360; }
 .monitor-nav a { font-size:.87rem; }
 main { padding-inline:0; }
-#systematic-flows .position-table { width:100%; max-width:48rem; }
-#systematic-flows .position-table :is(th,td) { padding:.35rem .6rem; text-align:right; }
-#systematic-flows .position-table th:first-child { text-align:left; }
-#systematic-flows .position-table td { white-space:nowrap; }
-#systematic-flows .position-table,#risk-parity table { min-width:0; }
+#systematic-flows .position-table-wrap { max-width:100%; overflow-x:auto; }
+#systematic-flows .position-table { width:100%; min-width:0; table-layout:fixed; border-collapse:collapse; border-top:2px solid #5c5143; border-bottom:2px solid #5c5143; font-family:Arial,"Yu Gothic",sans-serif; font-size:14px; }
+#systematic-flows .position-table :is(th,td) { padding:7px 10px; text-align:right; white-space:nowrap; border:0; }
+#systematic-flows .position-table thead { background:transparent; border-bottom:1px solid #998b79; }
+#systematic-flows .position-table thead tr:first-child th:not(:first-child) { text-align:center; }
+#systematic-flows .position-table th[scope="row"], #systematic-flows .position-table th[rowspan] { text-align:left; }
+#systematic-flows .position-table thead tr:first-child th:first-child { width:32%; }
+#systematic-flows .position-table tbody th { font-weight:400; white-space:normal; overflow-wrap:anywhere; }
+#systematic-flows .position-table .positive.light { background:#eff7f1; }
+#systematic-flows .position-table .positive.medium { background:#dcefe2; }
+#systematic-flows .position-table .positive.strong { background:#c4e3ce; }
+#systematic-flows .position-table .negative.light { background:#fbf1ef; }
+#systematic-flows .position-table .negative.medium { background:#f5dfda; }
+#systematic-flows .position-table .negative.strong { background:#ecc8c0; }
+#systematic-flows .position-change { color:#655d53; }
+@media(max-width:500px) {
+  #systematic-flows .position-table { font-size:11px; }
+  #systematic-flows .position-table :is(th,td) { padding:6px 2px; }
+  #systematic-flows .position-table thead th { white-space:normal; overflow-wrap:anywhere; }
+}
+#risk-parity table { min-width:0; }
+
+#systematic-flows .position-table tbody td:nth-child(4),
+#systematic-flows .position-table thead tr:first-child th:nth-child(3),
+#systematic-flows .position-table thead tr:nth-child(2) th:nth-child(3) { border-left:1px solid #c6bcae; }
+#systematic-flows > p:first-of-type { font-size:.85rem; line-height:1.5; margin-bottom:.7rem; }
