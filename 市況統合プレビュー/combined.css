@@ -53,4 +53,3 @@ main { padding-inline:0; }
 @media(max-width:600px) { #rebalance-6040 svg text { font-size:24px; } }
 #rebalance-6040 .position-table thead th:first-child { width:28%; text-align:left; }
 #rebalance-6040 .position-table thead tr:first-child th:not(:first-child) { text-align:right; }
-#rebalance-6040 .position-table :is(th,td):last-child { border-left:1px solid #c6bcae; }
